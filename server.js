@@ -48,7 +48,7 @@ const routes = [
   ["GET", /^\/v1\/orders\/([^/]+)$/, (req, res, [n]) => orders.has(n) ? json(res, 200, orders.get(n)) : json(res, 404, { error: "not found" })],
   ["GET", /^\/p\/.+\.jpg$/, (req, res) => {
     res.writeHead(200, { "content-type": "image/svg+xml" });
-    res.end('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="375"><rect width="100%" height="100%" fill="#eee"/><text x="50%" y="50%" text-anchor="middle" font-size="64">👟</text></svg>');
+    res.end('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="375"><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="20" width="40" height="40" fill="#8e4f9c"/><rect x="240" y="20" width="40" height="40" fill="#8e4f9c"/><rect x="80" y="100" width="40" height="40" fill="#8e4f9c"/><rect x="130" y="100" width="40" height="40" fill="#8e4f9c"/><rect x="180" y="100" width="40" height="40" fill="#8e4f9c"/><rect x="80" y="150" width="40" height="40" fill="#8e4f9c"/><rect x="180" y="150" width="40" height="40" fill="#8e4f9c"/><rect y="290" width="300" height="85" fill="#1d1b26"/><rect y="284" width="300" height="6" fill="#8e4f9c"/><text x="150" y="345" text-anchor="middle" fill="#fff" font-family="monospace" font-size="34">TEST 1</text></svg>');
   }],
 ];
 
